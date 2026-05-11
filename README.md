@@ -9,7 +9,7 @@ Chương trình nhận một ảnh mắt đầu vào, phát hiện đồng tử 
 Chạy lệnh:
 
 ```bash
-python iris_recognition_demo.py data/004/L/S5004L03.jpg
+python iris_recognition_demo.py data/000/R/S5000R03.jpg
 ```
 
 ## 2. Chương trình sẽ thực hiện
