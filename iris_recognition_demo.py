@@ -136,7 +136,7 @@ def print_final_decision(best_match):
 
     if best_match is None:
         print("Kết quả tốt nhất      : không")
-        print("Quyết định            : KHÔNG RÕ / KHÔNG ĐẠN DỰ")
+        print("Quyết định            : KHÔNG")
         return
 
     label = best_match[0]
